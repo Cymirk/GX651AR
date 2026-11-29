@@ -21,3 +21,5 @@ Upstream info:
 Sent in 10/28/26
 
 Main Linux Kernel:  https://patchwork.kernel.org/series/1195095/
+it never got a reply so I made V2
+https://lore.kernel.org/platform-driver-x86/20261128221454.6749-1-cymirk874@gmail.com/T/
