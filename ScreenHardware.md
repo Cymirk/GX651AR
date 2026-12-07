@@ -1,4 +1,4 @@
-##GX651AR – Dual-Screen Orientation Mapping
+##GX651AR – Dual-Screen Orientation Mapping##
 Hardware identified so far
 
 Item       	Information
