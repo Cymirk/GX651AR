@@ -1,8 +1,10 @@
 ## Project to set up orientation clarification for KWIN
- no modes enable screen mirroring
- Five Screen Modes
- Keyboard is detached for dual screen modes
- Second screen turns on automatically when keyboard is detached
+
+no modes enable screen mirroring
+ 
+Five Screen Modes
+Keyboard is detached for dual screen modes
+Second screen turns on automatically when keyboard is detached
 Laptop, Dual, Tent, Sharing, Book modes
 
 # Laptop mode
