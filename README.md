@@ -7,8 +7,9 @@ keyboard brightness and other vendor buttons needs GHOUL's patch for both wired 
 
 ## Many thanks to the OGC community for all the help!
 
+```BOOT_IMAGE=(hd0,gpt2)/vmlinuz-7.3.8-300.fc45.x86_64 root=UUID=8ea07e50-f12e-4ecc-8534-5611ae88da54 ro rootflags=subvol=root rd.luks.uuid=luks-496ef384-094e-4064-9100-d4cc8594b83b rhgb quiet xe.enable_psr=0 rd.driver.blacklist=nouveau,nova_core modprobe.blacklist=nouveau,nova_core```
 
-#Hardware Notes
+# Hardware Notes
 Laptop has an "Accelerometer" 
 Device: Intel(R) Integrated Sensor Solution
 PCI ID: PCI\VEN_8086&DEV_E345
