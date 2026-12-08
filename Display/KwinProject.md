@@ -1,25 +1,48 @@
-# set up orientation
+## Project to set up orientation clarification for KWIN
+# no modes enable screen mirroring
+# Five Screen Modes
+# Keyboard is detached for dual screen modes
+# Second screen turns on automatically when keyboard is detached
+Laptop, Dual, Tent, Sharing, Book modes
 
-5 modes.
-Laptop, Dual, Tent, Sharing, Book.
+# Laptop mode
+Single screen - Keyboard attached - Don't see the need for auto rotation here but it already works so leave it alone.
 
-Laptop - Single screen - Don't see the need for auto rotation here but it already works so leave it alone.
-Dual - Dual Screens - Keyboard is removed and second screen in automatically turned on. Check mouse transfer. Orientation is perfect leave it alone.
-Tent - Tent mode uses both screens - the primary display is flipped away from the user into an A-Frame with hinge sensors around 200. In this mode the secondary screen remains in front of user while the primary screen will need to flip 180
-Sharing mode - 
+ 
+# Dual Screen Mode
+Standard Dual Screens One above the other - Check mouse transfer. Orientation is perfect leave it alone.
+
+# Tent Mode
+Dual Screen A-Frame - The primary display is flipped away from the user into an A-Frame with hinge sensors around 200. In this mode the secondary screen remains in front of user while the primary screen will need to flip orientation by 180 degrees.
+
+# Sharing mode
+Both screens lay down flat - will also need flipped like tent mode. This will need to check that the screens are both flat.
+this might need hinge at 180 as well as another sensor to know the base is laying flat. or else it might flip screen when on dual screen.
+
+# Book Mode
+Dual screen screens are side by side. This can be done two ways. Both clockwise 90 degrees and counter clockwise 90 degrees from standard position.
+with book mode the accelerometer that detects orientation can use that orientation on both screens in this mode 
 
 
 # id each screen
-
-when rotated check mouse transfer 
+# check mouse transfer with each orientation 
 
 On default settings, Windows still treats the two screens as stacked vertically (top and bottom), 
 so, you move the mouse off the top or bottom edge of your screen—specifically pushing the cursor up past the top edge of the main (top) display to cross over onto the second screen.
 
 
+# current my build does not move the start menu.
+not looked into setting for this to even know if its related.
+
 On default Windows 11 settings, the Start button appears on the taskbar at the bottom of both displays
 meaning it stays at the bottom-center of your primary screen and also shows up at the bottom-center of the second screen.
 Because Windows 11 enables "Show my taskbar on all displays" out of the box, both screens get their own taskbar with a Start icon.
+
+
+# Hardware identification 
+
+
+
 
 
 
