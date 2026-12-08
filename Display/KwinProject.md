@@ -44,8 +44,32 @@ meaning it stays at the bottom-center of your primary screen and also shows up a
 Because Windows 11 enables "Show my taskbar on all displays" out of the box, both screens get their own taskbar with a Start icon.
 
 
-# Hardware identification 
+# General Hardware identification 
 
+1. Accelerometer
+There is a standardized hardware identifier in the HID Sensor specification:
+Identifier	Value
+Sensor type	3D Accelerometer
+HID Usage Page	0x20
+HID Usage ID	0x73
+Combined Usage	0x200073
+
+Linux also has a standardized IIO interface for identifying an accelerometer through its exposed X/Y/Z acceleration channels. 
+
+
+
+2. Hinge-angle sensor
+There is also a standardized HID identifier specifically for this sensor.
+
+The USB-IF approved HID Usage Table Review Request 92, titled Hinge Angle Sensor.
+Identifier	Value
+Sensor type	Other: Hinge Angle
+HID Usage Page	0x20
+HID Usage ID	0xE4
+Data field	Hinge Angle (0x05E1)
+
+
+Linux also supports an Intel-specific implementation that exposes the hinge sensor through IIO, including a channel label of hinge.
 
 
 
