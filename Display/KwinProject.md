@@ -44,6 +44,65 @@ meaning it stays at the bottom-center of your primary screen and also shows up a
 Because Windows 11 enables "Show my taskbar on all displays" out of the box, both screens get their own taskbar with a Start icon.
 
 
+
+
+
+# hardware id code
+
+
+
+
+QStringList findHingeSensors()
+{
+    QStringList found;
+
+    // Intel / IIO: find an angular channel labelled "hinge"
+    QDir iio("/sys/bus/iio/devices");
+
+    for (const QFileInfo &dev :
+         iio.entryInfoList({"iio:device*"}, QDir::Dirs | QDir::NoDotAndDotDot)) {
+
+        QDir device(dev.filePath());
+
+        for (const QFileInfo &label :
+             device.entryInfoList({"in_angl*_label"}, QDir::Files)) {
+
+            QFile file(label.filePath());
+
+            if (!file.open(QIODevice::ReadOnly))
+                continue;
+
+            if (file.readAll().trimmed() != "hinge")
+                continue;
+
+            QString raw = label.filePath();
+            raw.chop(QStringLiteral("_label").size());
+            raw += "_raw";
+
+            if (QFileInfo::exists(raw))
+                found << "Intel/IIO: " + raw;
+        }
+    }
+
+    // AMD / SFH: find the hinge_angle sysfs attribute
+    QDir amd("/sys/bus/pci/drivers/pcie_mp2_amd");
+
+    for (const QFileInfo &dev :
+         amd.entryInfoList(QDir::Dirs | QDir::NoDotAndDotDot)) {
+
+        QString angle = dev.filePath() + "/hinge_angle";
+
+        if (QFileInfo::exists(angle))
+            found << "AMD/SFH: " + angle;
+    }
+
+    return found;
+}
+
+
+
+
+
 # General Hardware identification 
 
 1. Accelerometer
