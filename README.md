@@ -1,4 +1,4 @@
-# Linux Kernel 7.3.7 Fedora 45
+# Linux Kernel 7.3.8 Fedora 45
 # Bios Version 310
 Record linux patches and keep it fully documented.
 Some of these patches have already been sent upstream. When upstream reaches Main linux kernel, patches will be removed to avoid confusion. (Check README.md for exact info)
